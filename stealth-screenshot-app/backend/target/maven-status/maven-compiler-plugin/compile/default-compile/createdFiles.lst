@@ -1,0 +1,5 @@
+com\example\screenshot\service\ScreenshotService.class
+com\example\screenshot\repository\ScreenshotRepository.class
+com\example\screenshot\model\ScreenshotEvent.class
+com\example\screenshot\controller\ScreenshotController.class
+com\example\screenshot\ScreenshotApplication.class
